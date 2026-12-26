@@ -5,7 +5,7 @@ Distribuição Linux com KDE Plasma puro sobre o Debian testing, irmã do
 instalador e o mesmo repositório de atualizações.
 
 - Base: Debian testing (hoje o forky, futuro Debian 14), só amd64, Secure Boot ligado.
-- Versão: número do Debian + codinome de tipo de porta (14 **Arco**). Em desenvolvimento: `14~devN`.
+- Versão: número do Debian + codinome de portal famoso (14 **Arco**). Em desenvolvimento: `14~devN`.
 - KDE Plasma puro, Wayland padrão, BTRFS + Timeshift, Flatpak de fábrica.
 - Atualizações só pelo Discover; pacotes próprios no repositório APT único do Alpendre, `alpendre-os-apt`
   (pasta `forky`).
