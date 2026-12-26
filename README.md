@@ -17,7 +17,7 @@ As decisões completas estão em [`docs/decisoes.md`](docs/decisoes.md).
 
 ## Telas
 
-Alpendre OS 14 Arco dev 5, na sessão ao vivo do pendrive (máquina virtual, 1920×1080). O papel de parede
+Alpendre OS 14 Arco dev 11, na sessão ao vivo do pendrive (máquina virtual, 1920×1080). O papel de parede
 muda a cada vez que o pendrive liga.
 
 | | |
