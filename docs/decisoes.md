@@ -13,7 +13,7 @@ Base
 - Repositórios do Alpendre: alpendre-componentes (peças comuns às duas distribuições), alpendre-os-apt (pacotes das duas, GitHub Pages: pool/comum + pool/forky), alpendre-os-ubuntu, alpendre-os-pop (a versão COSMIC, base Pop!_OS 26.04, decidida em 13/12/2026) e este. Só esses cinco.
 
 Sistema
-- O mesmo do Alpendre OS base Ubuntu: KDE Plasma puro, Wayland padrão, sessão X11 opcional, KRDP e xrdp; BTRFS (@ e @home) com Timeshift; Flatpak + Flathub; Brave (no lugar do Google Chrome desde 30/12/2026, porque os termos do Google não deixam distribuí-lo na ISO) e Firefox (Mozilla) em .deb; Sublime Text; ABNT2 e EUA internacional; zram, impressoras e Bluetooth.
+- O mesmo do Alpendre OS base Ubuntu: KDE Plasma puro, Wayland padrão, sessão X11 opcional, KRDP e xrdp; BTRFS (@ e @home) com Timeshift; Flatpak + Flathub; Brave (no lugar do Google Chrome desde 30/12/2026, porque os termos do Google não deixam distribuí-lo na ISO; o Chrome ficou nos "Programas opcionais", baixado direto do Google) e Firefox (Mozilla) em .deb; Sublime Text; ABNT2 e EUA internacional; zram, impressoras e Bluetooth.
 - Sem Snap (o Debian não tem). Firefox da Mozilla, não o firefox-esr.
 - Fora do testing em dez/2026 (voltam quando o Debian devolver): hplip e printer-driver-all (impressoras HP: ficam os outros drivers), network-manager-sstp (a VPN SSTP fica só com o sstp-client).
 
