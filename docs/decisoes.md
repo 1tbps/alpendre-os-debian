@@ -14,7 +14,7 @@ Base
 
 Sistema
 - O mesmo do Alpendre OS base Ubuntu: KDE Plasma puro, Wayland padrão, sessão X11 opcional, KRDP e xrdp; BTRFS (@ e @home) com Timeshift; Flatpak + Flathub; Firefox (Mozilla) em .deb como navegador padrão (desde 30/12/2026; Brave e Google Chrome são "Programas opcionais", baixados direto de cada empresa, porque os termos do Google não deixam distribuir o Chrome na ISO); Sublime Text; ABNT2 e EUA internacional; zram, impressoras e Bluetooth.
-- Firefox (30/12/2026): em português do Brasil desde a primeira abertura, com corretor, e sem as perguntas de boas-vindas (importar, tornar padrão, conta, tema), pelo arquivo de políticas oficial /etc/firefox/policies/policies.json; a pessoa ainda pode trocar o idioma. O aviso dos termos de uso da Mozilla fica: a política SkipTermsOfUse gravaria um "aceito" que a pessoa não deu. Antes de publicar as ISOs, falta a autorização da Mozilla (trademark-permissions@mozilla.com): a regra de marcas dela só libera sem pedir o Firefox sem nenhuma mudança de configuração, na versão mais nova e de graça.
+- Firefox (30/12/2026): o original, sem nenhuma configuração do Alpendre; abre em português do Brasil pelo pacote de idioma (firefox-l10n-pt-br, da Mozilla) e pelo idioma do sistema. As perguntas da primeira abertura ficam (Fernando): a regra de marcas da Mozilla exige autorização para distribuir o Firefox com configurações mudadas. Não criar /etc/firefox/policies.
 - Sem Snap (o Debian não tem). Firefox da Mozilla, não o firefox-esr.
 - Fora do testing em dez/2026 (voltam quando o Debian devolver): hplip e printer-driver-all (impressoras HP: ficam os outros drivers), network-manager-sstp (a VPN SSTP fica só com o sstp-client).
 
