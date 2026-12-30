@@ -35,7 +35,7 @@ muda a cada vez que o pendrive liga.
 |---|---|
 | `config/alpendre.env` | versão, codinome e base do Debian (o único lugar a mudar a cada versão) |
 | `config/pacotes/` | listas de pacotes comuns a todas as edições: o que instalar e o que remover |
-| `config/includes/etc/apt/` | repositórios do Sublime, Chrome e Firefox |
+| `config/includes/etc/apt/` | repositórios do Sublime e Firefox |
 | `config/includes/etc/calamares/` | instalador (Calamares), com os opcionais |
 | `config/hooks/` | scripts comuns rodados dentro do sistema durante o build, em ordem numérica |
 | `config/edicoes/<edição>/` | o que é de cada área de trabalho (hoje só `kde`): `edicao.env`, `pacotes.list`, `alpendre.list`, `alpendre-se-houver.list`, `includes/` e `hooks/` (rodados depois dos comuns) |
