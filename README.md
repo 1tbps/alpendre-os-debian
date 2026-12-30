@@ -70,3 +70,12 @@ scripts/builder.sh
 A ISO pronta fica em `~/Projetos/alpendre-os-debian-isos`.
 
 **Testar:** máquina virtual no UTM com UEFI e Secure Boot (a ISO só dá boot em UEFI).
+
+## Licença
+
+Alpendre OS Project, 2026. O que foi feito para o Alpendre OS neste repositório é software livre, sob a
+[GNU GPL versão 3](LICENSE) ou, se preferir, qualquer versão posterior: qualquer pessoa pode usar,
+estudar, modificar e distribuir; quem distribuir uma versão modificada mantém o código aberto.
+
+Os programas de terceiros que a ISO instala, e as partes de outros projetos usadas aqui, continuam com a
+licença de cada um.
