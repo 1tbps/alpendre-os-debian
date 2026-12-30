@@ -14,6 +14,7 @@ Base
 
 Sistema
 - O mesmo do Alpendre OS base Ubuntu: KDE Plasma puro, Wayland padrão, sessão X11 opcional, KRDP e xrdp; BTRFS (@ e @home) com Timeshift; Flatpak + Flathub; Firefox (Mozilla) em .deb como navegador padrão (desde 30/12/2026; Brave e Google Chrome são "Programas opcionais", baixados direto de cada empresa, porque os termos do Google não deixam distribuir o Chrome na ISO); Sublime Text; ABNT2 e EUA internacional; zram, impressoras e Bluetooth.
+- SourceForge (30/12/2026): https://sourceforge.net/p/alpendre-os/. O "Montar ISO" só envia para lá se a opção for marcada (vem desmarcada), pela chave SSH do segredo SOURCEFORGE_CHAVE. "Testar SourceForge" confere o acesso sem enviar nada.
 - Firefox (30/12/2026): o original, sem nenhuma configuração do Alpendre; abre em português do Brasil pelo pacote de idioma (firefox-l10n-pt-br, da Mozilla) e pelo idioma do sistema. As perguntas da primeira abertura ficam (Fernando): a regra de marcas da Mozilla exige autorização para distribuir o Firefox com configurações mudadas. Não criar /etc/firefox/policies.
 - Sem Snap (o Debian não tem). Firefox da Mozilla, não o firefox-esr.
 - Fora do testing em dez/2026 (voltam quando o Debian devolver): hplip e printer-driver-all (impressoras HP: ficam os outros drivers), network-manager-sstp (a VPN SSTP fica só com o sstp-client).
