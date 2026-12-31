@@ -14,8 +14,9 @@ keyutils
 systemd-timesyncd
 kdialog
 dbus-bin
-# VPN SSTP: o network-manager-sstp (tela de configuração) está fora do testing agora (dez/2026)
+# VPN SSTP (a tela de configuração já vem no plasma-nm)
 sstp-client
+network-manager-sstp
 # VPN PPTP, padrões do Kerberos (/etc/krb5.conf) e o samba-tool
 network-manager-pptp
 krb5-config
