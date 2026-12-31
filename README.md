@@ -5,7 +5,7 @@ Distribuição Linux com KDE Plasma puro sobre o Debian testing, irmã do
 instalador e o mesmo repositório de atualizações.
 
 - Base: Debian testing (hoje o forky, futuro Debian 14), só amd64, Secure Boot ligado.
-- Versão: número do Debian + codinome de portal famoso (14 **Arco**). Em desenvolvimento: `14~devN`.
+- Nome e versão: Alpendre OS **Fogo** + número do Debian (Fogo 14). Em desenvolvimento: `14~devN`.
 - KDE Plasma puro, Wayland padrão, BTRFS + Timeshift, Flatpak de fábrica.
 - Atualizações só pelo Discover; pacotes próprios no repositório APT único do Alpendre, `alpendre-os-apt`
   (pasta `forky`).
@@ -17,7 +17,7 @@ As decisões completas estão em [`docs/decisoes.md`](docs/decisoes.md).
 
 ## Telas
 
-Alpendre OS 14 Arco dev 11, na sessão ao vivo do pendrive (máquina virtual, 1920×1080). O papel de parede
+Alpendre OS Fogo 14 (telas de antes da troca do nome, ainda com "Arco"), na sessão ao vivo do pendrive (máquina virtual, 1920×1080). O papel de parede
 muda a cada vez que o pendrive liga.
 
 | | |
@@ -33,7 +33,7 @@ muda a cada vez que o pendrive liga.
 
 | Caminho | Conteúdo |
 |---|---|
-| `config/alpendre.env` | versão, codinome e base do Debian (o único lugar a mudar a cada versão) |
+| `config/alpendre.env` | versão, nome e base do Debian (o único lugar a mudar a cada versão) |
 | `config/pacotes/` | listas de pacotes comuns a todas as edições: o que instalar e o que remover |
 | `config/includes/etc/apt/` | repositórios do Sublime e Firefox |
 | `config/includes/etc/calamares/` | instalador (Calamares), com os opcionais |
